@@ -69,6 +69,14 @@ This project focuses on analyzing social media engagement metrics to understand 
 
 ---
 
+### 📊 Interactive Bubble Chart
+
+Explore the interactive visualization of social media engagement patterns.
+
+🔗 https://jovittabharathi.github.io/Social-Media-Engagement-Analytics-using-Python-for-DA/Python%20DA%20Capstone%20Project/interactive_bubble_chart.html
+
+---
+
 ### 🏁 Conclusion
 
 This project demonstrates a structured approach to data analytics, covering data cleaning, exploratory data analysis, visualization, and insight generation.
